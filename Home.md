@@ -35,4 +35,4 @@
 * Secret sharing algorithm to solve collective authorization problem faced by social movements using social media accounts imposing heirarchical control structure through form of admin password (as diagnosed in [this bug report to Twitter](https://twittercommunity.com/t/bug-report-major-security-hole-in-twitter/24787))
 
 ### Journal 
-1. [[I'm going to Hacker School, huzzah!|journal_1]
+1. [[I'm going to Hacker School, huzzah!|journal_1]]
