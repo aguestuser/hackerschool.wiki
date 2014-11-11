@@ -1,4 +1,9 @@
 ## Austin Goes to Hacker School!
+
+### What's Hacker School?
+It's a curriculum-less, facilitator-ful "un-school" full of friendly smart people who love coding all trying to help each other get better, within a loose set of anti-oppressive social rules. They do a pretty good job of describing themselves [here](http://hackerschool.com)
+
+### What's on this Wiki?
 * [Interests](#interests)
 * [Potential Projects](#potential_projects)
 * [Things friends think I should learn](#friend_suggestions)
