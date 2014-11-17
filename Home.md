@@ -1,13 +1,45 @@
 ## Austin Goes to Hacker School!
 
 ### What's Hacker School?
-It's a curriculum-less, facilitator-ful "un-school" full of friendly smart people who love coding all trying to help each other get better, within a loose set of anti-oppressive social rules. They do a pretty good job of describing themselves [here](http://hackerschool.com)
+It's a curriculum-less, facilitator-ful "un-school" full of friendly smart people who love to program all trying to help each other get better, within a loose set of anti-oppressive social rules. They do a pretty good job of describing themselves [here](http://hackerschool.com)
 
 ### What's on this Wiki?
+* [Goals / Active Projects](#goals)
 * [Interests](#interests)
 * [Potential Projects](#potential_projects)
 * [Things friends think I should learn](#friend_suggestions)
 * [Journal](#journal)
+
+<a name = "goals">
+
+### Goals (Week 1)
+* Get better at functional programming
+  * Work through (at least) first chapter of following books:
+    * Functional Programming in Javascript
+    * PLAI
+  * Incorporate lessons back into lots_o_info
+  * Bring accomplishments & questions to Alan
+
+### Resources
+#### Functional Programming
+* Books
+  * [Functional Javascript](http://it-ebooks.info/book/2573/)
+    * source code: [https://github.com/funjs](https://github.com/funjs)
+  * [Little Schemer](ftp://ftp.fixme.ch/free_for_all/Ebook/IT%20eBooks/Software%20Engineering/System%20&%20Scientific/Scheme/The%20Little%20Schemer.pdf)
+    * also see: [The Little Javascripter](http://www.crockford.com/javascript/little.html)
+  * []
+* Examples
+  * [Om](https://github.com/swannodette/om): leverages immutable state to do easy undos
+  * [The Obvious Python Parser](http://blog.nullspace.io/obvious-python-parser.html)
+  * [Roll Your Own Window Manager](http://donsbot.wordpress.com/2007/05/01/roll-your-own-window-manager-part-1-defining-and-testing-a-model/)
+#### Language Design
+  * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)
+
+### Docs
+#### Racket
+* [The Racket Guide (local)](file:///Applications/Racket%20v6.1/doc/guide/index.html)
+* [Quick Guide (local)](file:///Applications/Racket%20v6.1/doc/quick/index.html#%28part._top%29)
+* [Racket XREPL (local)](file:///Applications/Racket%20v6.1/doc/xrepl/index.html)
 
 <a name="interests">
 ### Interests
@@ -38,6 +70,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 * Horizontal decision-making platforms (eg: [Loomio](https://www.loomio.org/))
 * Texting apps that can be used securly and privately in mass mobilizations or other organizing contexts
 * Tools that suport regional corporate power analysis focused on a specific metro area in dialogue with [LittleSis](http://littlesis.org)
+* bash
 * Emacs
 * rsync, scp, or sftp
 * email clients
