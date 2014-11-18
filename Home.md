@@ -21,19 +21,37 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
   * Bring accomplishments & questions to Alan
 
 ### Resources
+
 #### Functional Programming
 * Books
   * [Functional Javascript](http://it-ebooks.info/book/2573/)
     * source code: [https://github.com/funjs](https://github.com/funjs)
   * [Little Schemer](ftp://ftp.fixme.ch/free_for_all/Ebook/IT%20eBooks/Software%20Engineering/System%20&%20Scientific/Scheme/The%20Little%20Schemer.pdf)
     * also see: [The Little Javascripter](http://www.crockford.com/javascript/little.html)
-  * []
+  * [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
+
+* Tutorials
+  * [Write Yourself A Scheme in 48 Hours](http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
 * Examples
   * [Om](https://github.com/swannodette/om): leverages immutable state to do easy undos
+  * [Sudoku in Clojure](https://gist.github.com/swannodette/3217582)
   * [The Obvious Python Parser](http://blog.nullspace.io/obvious-python-parser.html)
   * [Roll Your Own Window Manager](http://donsbot.wordpress.com/2007/05/01/roll-your-own-window-manager-part-1-defining-and-testing-a-model/)
+
 #### Language Design
   * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)
+
+#### CLI/bash
+* Tutorials
+  * [Learn Code the Hard Way: Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+
+#### Distributed Systems
+* Articles
+  * [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
+
+#### Git
+* Tutorials
+  * [Ry's Git Tutorial](http://rypress.com/tutorials/git/index.html)
 
 ### Docs
 #### Racket
