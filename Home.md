@@ -84,6 +84,9 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 * Tutorials
   * [Ry's Git Tutorial](http://rypress.com/tutorials/git/index.html)
 
+#### CS Papers
+* [An Axiomatic Basis for Computer Programming](http://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf)
+
 ### Docs
 #### Racket
 * [The Racket Guide (local)](file:///Applications/Racket%20v6.1/doc/guide/index.html)
