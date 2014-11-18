@@ -5,6 +5,9 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 ### What's on this Wiki?
 * [Goals / Active Projects](#goals)
+* [Resources](#resources)
+  * [Starting Rotation](#starting_rotation)
+  * [Bullpen](#bullpen)
 * [Interests](#interests)
 * [Potential Projects](#potential_projects)
 * [Things friends think I should learn](#friend_suggestions)
@@ -20,9 +23,22 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
   * Incorporate lessons back into lots_o_info
   * Bring accomplishments & questions to Alan
 
+
+<a name="resources"
 ### Resources
 
+<a name="starting_rotation">
+### Starting Rotation (books to work through actively)
+
+1. [PLAI](http://mitpress.mit.edu/sicp/full-text/book/book.html)
+2. [Functional Javascript](http://it-ebooks.info/book/2573/)
+3. 
+
+<a name = "bullpen">
+### Bullpen
+
 #### Functional Programming
+
 * Books
   * [Functional Javascript](http://it-ebooks.info/book/2573/)
     * source code: [https://github.com/funjs](https://github.com/funjs)
@@ -30,13 +46,28 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
     * also see: [The Little Javascripter](http://www.crockford.com/javascript/little.html)
   * [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 
-* Tutorials
+* Tutorials/Courses
   * [Write Yourself A Scheme in 48 Hours](http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
+
 * Examples
   * [Om](https://github.com/swannodette/om): leverages immutable state to do easy undos
   * [Sudoku in Clojure](https://gist.github.com/swannodette/3217582)
   * [The Obvious Python Parser](http://blog.nullspace.io/obvious-python-parser.html)
   * [Roll Your Own Window Manager](http://donsbot.wordpress.com/2007/05/01/roll-your-own-window-manager-part-1-defining-and-testing-a-model/)
+
+* Libraries
+  * [mori]()
+
+#### JS
+* Libraries/Frameworks
+  * [jsx](http://facebook.github.io/react/docs/jsx-in-depth.html)
+  * [react.js](http://facebook.github.io/react/)
+  * [angular.js](https://angularjs.org/)
+
+#### Scala
+  * [Scala Puzzlers](http://www.artima.com/shop/scala_puzzlers)
+  * [Functional Programming Principles in Scala (Coursera)](https://www.coursera.org/course/progfun)
+  * [Programming in Scala 2nd edition](http://www.chegg.com/textbooks/programming-in-scala-2nd-edition-9780981531649-0981531644?trackid=SZgDVYy1&strackid=A7rm7abq&ii=1&om_ss=1)
 
 #### Language Design
   * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)
