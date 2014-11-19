@@ -24,7 +24,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
   * Bring accomplishments & questions to Alan
 
 
-<a name="resources"
+<a name="resources">
 ### Resources
 
 <a name="starting_rotation">
@@ -57,12 +57,18 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 * Libraries
   * [mori]()
+  * [immutable-js](immutable-js)
+  * flow(static typechecking for js)
+    * [desription](https://code.prod.facebook.com/posts/1505962329687926/flow-a-new-static-type-checker-for-javascript/)
+    * [source (ocaml)](https://github.com/facebook/flow)
+  * 
 
 #### JS
 * Libraries/Frameworks
   * [jsx](http://facebook.github.io/react/docs/jsx-in-depth.html)
   * [react.js](http://facebook.github.io/react/)
   * [angular.js](https://angularjs.org/)
+  * 
 
 #### Scala
   * [Scala Puzzlers](http://www.artima.com/shop/scala_puzzlers)
