@@ -72,6 +72,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 #### Scala
   * [Scala Puzzlers](http://www.artima.com/shop/scala_puzzlers)
+  * [Functional Programming in Scala](http://it-ebooks.info/book/3099/)
   * [Functional Programming Principles in Scala (Coursera)](https://www.coursera.org/course/progfun)
   * [Programming in Scala 2nd edition](http://www.chegg.com/textbooks/programming-in-scala-2nd-edition-9780981531649-0981531644?trackid=SZgDVYy1&strackid=A7rm7abq&ii=1&om_ss=1)
 
