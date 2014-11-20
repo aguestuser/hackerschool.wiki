@@ -5,6 +5,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 ### What's on this Wiki?
 * [Goals / Active Projects](#goals)
+* [Questions](#questions)
 * [Resources](#resources)
   * [Starting Rotation](#starting_rotation)
   * [Bullpen](#bullpen)
@@ -22,6 +23,19 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
     * PLAI
   * Incorporate lessons back into lots_o_info
   * Bring accomplishments & questions to Alan
+
+<a name = "questions">
+
+### Questions
+* What are s-expressions *actually*? (they're filling the role of "magic words" right now in my understanding of parsing in PLAI)
+* What are sockets? How do web frameworks use them? Why is sockets.io useful?
+* What's an interestig project to work on with Margo that would involve reading and understanding the source code for express.js
+* Should I learn python?
+* Should I work through SCIP?
+* What is a monad?
+* How do stack pointers work?
+* What's the differencew between the stack and the heap?
+* What is category theory?
 
 
 <a name="resources">
@@ -83,6 +97,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 #### CLI/bash
 * Tutorials
   * [Learn Code the Hard Way: Command Line Crash Course](http://cli.learncodethehardway.org/book/)
+  * [The Linux Command Line](http://linuxcommand.org/tlcl.php)
 
 #### Distributed Systems
 * Articles
