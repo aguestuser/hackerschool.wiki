@@ -14,7 +14,9 @@
 #### be nice
 
 * the dancing dog
+
 ** "the marvel is not that it dances well, but that it dances at all"
+
 ** mathematicians aren't people who don't find learning math hard, but people who enjoy continually finding it difficutl and don't give up
 
 * softening the walnut
