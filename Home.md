@@ -32,7 +32,8 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 1. [PLAI](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 2. [Functional Javascript](http://it-ebooks.info/book/2573/)
-3. 
+  * [source code](https://github.com/funjs)
+  * [site](http://www.functionaljavascript.com/)
 
 <a name = "bullpen">
 ### Bullpen
