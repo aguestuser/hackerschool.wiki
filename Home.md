@@ -164,4 +164,4 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 <a name="journal">
 ### Journal 
-1. [[I'm going to Hacker School, huzzah!|journal_1]]
+1. [[I'm going to Hacker School, huzzah!|journal_01]]
