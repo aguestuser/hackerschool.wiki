@@ -44,6 +44,9 @@
   * self-quizing
   * "actively interrupt the process of forgeting"
   * great way to quiz yourself is to *do a project*
+  -> running list of questions 
+    * feinman technique: decompose questions into smaller questions, answer the smallest unit first 
+    * aggregate questions into larger overarching questions
 * make it difficult
   * deliberately making yr study more difficult makes it more durable
   * spacing, interleaving, mixing up practice
@@ -67,3 +70,7 @@
 * the practicing mind
 * make it stick
 * how to solve it
+
+#### tips & tricks
+* watch videos at sped-up rate
+  * download and use VLC w/ small increments/decrements

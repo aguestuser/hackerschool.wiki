@@ -27,15 +27,23 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 <a name = "questions">
 
 ### Questions
-* What are s-expressions *actually*? (they're filling the role of "magic words" right now in my understanding of parsing in PLAI)
-* What are sockets? How do web frameworks use them? Why is sockets.io useful?
-* What's an interestig project to work on with Margo that would involve reading and understanding the source code for express.js
-* Should I learn python?
-* Should I work through SCIP?
-* What is a monad?
-* How do stack pointers work?
-* What's the differencew between the stack and the heap?
-* What is category theory?
+* Racket
+  * What are s-expressions *actually*? (they're filling the role of "magic words" right now in my understanding of parsing in PLAI)
+* JS
+  * What are sockets? How do web frameworks use them? Why is [socket.io](http://socket.io/) useful?
+  * What's an interestig project to work on with Margo that would involve reading and understanding the source code for express.js?
+  * How does V8 work?
+    * some cool things it does: "native-code execution, just-in-time compilation, faster garbage collection, call-site caching, and in-lining"
+  * how does Google's Closure compiler work?
+* Languages
+  * Should I learn Python?
+* FP
+  * What is a monad?
+  * Should I work through SCIP?
+* CS
+  * How do stack pointers work?
+  * What's the differencew between the stack and the heap?
+  * What is category theory?
 
 
 <a name="resources">
@@ -83,7 +91,8 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
   * [jsx](http://facebook.github.io/react/docs/jsx-in-depth.html)
   * [react.js](http://facebook.github.io/react/)
   * [angular.js](https://angularjs.org/)
-  * 
+* Tools
+  * [benchmarking](http://www.jsperf.com)
 
 #### Scala
   * [Scala Puzzlers](http://www.artima.com/shop/scala_puzzlers)
@@ -134,6 +143,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 <a name="potential_projects">
 ### Potential Projects 
 * Follow along with *[Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)* by desugaring and re-implementing JavaScript
+* Re-implement Underscore.js?
 * Real estate sraping/mapping app for affordable housing organizers ([rudimentary first steps here](https://github.com/the-learning-collective/lots_o_info))
 * Similar app hosted locally on mesh network in Crown Heights (implementing [sudomesh](https://sudoroom.org/wiki/Mesh) with 5 volunteer sysadmins)
 
