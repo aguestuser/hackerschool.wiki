@@ -5,7 +5,9 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 ### What's on this Wiki?
 * [Goals / Active Projects](#goals)
+  * [Goals Archive](#goals_archive)
 * [Questions](#questions)
+  * [Questions Archive](#questions_archive)
 * [Resources](#resources)
   * [Starting Rotation](#starting_rotation)
   * [Bullpen](#bullpen)
@@ -16,35 +18,80 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 <a name = "goals">
 
-### Goals (Week 1)
-* Get better at functional programming
-  * Work through (at least) first chapter of following books:
-    * Functional Programming in Javascript
-    * PLAI
-  * Incorporate lessons back into lots_o_info
-  * Bring accomplishments & questions to Alan
+### Goals (Week 2)
+
+* Have a more directed check-in (see [below](#check_in_questions))
+* Get better at FP
+  * PLAI: Ch 4-6 (realistic?)
+  * FP in JS: Ch 2.2 - 4 (realistic?)
+* Incorporate lessons into LOI
+  * Add testing db
+  * Finish tests for linked doc write
+  * Import 
+* Express.js
+  * Do 2 tutorials
+  * Start reading (follow next() as first line of inquiry)
+  * Set time to folo w/ Margo next week & plan for inviting others
+* Level up tooling
+  * Emacs
+    * Use every day for journaling
+    * Complete 3 Emacs Rocks! modules
+    * Enable .md syntax highlighting
+    * Talk to Greg about racket mode
+  * Debugger
+    * Use it at least once in LOI
+  * CL
+    * on hold for moment (but I know the good books!)
+
+<a name = "goals_archive">
+
+### Goals Archive
+  * [[Week 1]|[goals_week_01]]
 
 <a name = "questions">
 
 ### Questions
-* Racket
-  * What are s-expressions *actually*? (they're filling the role of "magic words" right now in my understanding of parsing in PLAI)
+
+* For check-in
+
+  * Look at FP learning applied to LOI -- how'd I do?
+    * How to go about making parser a module instead of an object?
+      * Main question: what do I do with all the private methods?
+    * Substitute for private attributes/constants?
+      * Trying to be less OOP, I avoided creating *any* attributes on the parser object, when  it would have been convenient to have a couple for bits of state (paths, translations) that are provided by the user but bever change. Instead of storing these as attributes in the object, I passed them as arguments from a scope (the main loop or the testing suite) just outside the object. This was great because it allowd me to avoid creating state and maintain referential transparency, but it was annoying because I wound up having to pass around the same variable argument all the time. If I was doing OOP, I'd just make this a private attribute inside the class instance (eg: my.translations). But I'm not! Are there any other functional alternatives to get the same (DRY-er) result? Something involing currying or closure?
+    * Rename parse.js (since it includes parser.js and db_accessor.js) -- what is this higher scope that accesses both objects? "import.js"?
+    * interpreter pattern
+      * i'm told i'm using an "interpreter pattern." what does that mean?
+      * also told i'm running the risk of creating an overly abstruse DSL through this pattern. are there ways i could make this code more readable?
+    * Creating too many variables in main loop?
+    * How to test the ID bit (when it creates a unique ID!)
+    * Is it okay that I'm using tests & console.logs to debug instead of a formal debugger?
+      * If I wanted to use a debugger, what would that look like? 
+  * PLAI
+    * What's going on with this 's-expr thing?
+    * Can I come up with more questions????
+    
 * JS
+
+* _What's the project for the express.js close reading?_
   * What are sockets? How do web frameworks use them? Why is [socket.io](http://socket.io/) useful?
-  * What's an interestig project to work on with Margo that would involve reading and understanding the source code for express.js?
   * How does V8 work?
     * some cool things it does: "native-code execution, just-in-time compilation, faster garbage collection, call-site caching, and in-lining"
   * how does Google's Closure compiler work?
-* Languages
-  * Should I learn Python?
-* FP
-  * What is a monad?
-  * Should I work through SCIP?
-* CS
-  * How do stack pointers work?
-  * What's the differencew between the stack and the heap?
-  * What is category theory?
 
+* Languages
+  * When should I learn Python?
+
+* FP
+  * What is a monad?(*actually)
+
+* CS
+  * How do stack pointers work? What's the differencew between the stack and the heap?
+
+<a name="questions_archive">
+
+### Questions Archive
+  * [[Week 1]|[questions_week_01]]
 
 <a name="resources">
 ### Resources
@@ -118,6 +165,8 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 #### CS Papers
 * [An Axiomatic Basis for Computer Programming](http://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf)
+* [Understanding and Expressing Scalable Concurrency](http://www.mpi-sws.org/~turon/turon-thesis.pdf)
+  * See esp. Ch 2 on "Concurrency meets Parallelism"
 
 ### Docs
 #### Racket

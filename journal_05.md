@@ -47,10 +47,18 @@
   * is suuuper interested in distributed systems (etherium, etc.), was jazzed on loomio & shared pw idea, also learning haskel etc (b/c good at distributed systems)
   * could be fun to jam with! (although def. better than me)
 
+* chat
+  * searching for a way to select text, evaluate it directly in REPL
+    * tried combo of sublime SendText package, replpad (w/ custom package.json file created by invoking npm) --> BREAKS b/c of _
+      * -> hack 
+  * lo-dash, lazy.js (like underscore, but faster and some other bells & whistles)
+
 #### Talks
 * Zulip Thread viewer (Chase)
   * zulip.chaselambert.com
 * Distributed Consensus (Florian)
   * the "raft" algorithm
   * given a set of servers, choose the leader
+
+
  

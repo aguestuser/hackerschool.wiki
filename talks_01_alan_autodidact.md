@@ -1,5 +1,6 @@
 ### Alan on Autodidacticism
 11.20.14
+[Alan's notes](https://gist.github.com/happy4crazy/ba0b0226bb961d76477b)
 
 ### Outline
 * case studies
