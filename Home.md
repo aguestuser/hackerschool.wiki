@@ -46,7 +46,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 <a name = "goals_archive">
 
 ### Goals Archive
-  * [[Week 1]|[goals_week_01]]
+  * [[Week 1|goals_week_01]]
 
 <a name = "questions">
 
@@ -91,7 +91,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 <a name="questions_archive">
 
 ### Questions Archive
-  * [[Week 1]|[questions_week_01]]
+  * [[Week 1|questions_week_01]]
 
 <a name="resources">
 ### Resources
