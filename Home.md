@@ -21,26 +21,32 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 ### Goals (Week 2)
 
 * Have a more directed check-in (see [below](#check_in_questions))
+
 * Get better at FP
   * PLAI: Ch 4-6 (realistic?)
   * FP in JS: Ch 2.2 - 4 (realistic?)
+
 * Incorporate lessons into LOI
-  * Add testing db
-  * Finish tests for linked doc write
+  x Add testing db
+  x Finish tests for linked doc write
   * Import 
+
 * Express.js
-  * Do 2 tutorials
+  * Do 2 tutorials(which?)
   * Start reading (follow next() as first line of inquiry)
   * Set time to folo w/ Margo next week & plan for inviting others
+
 * Level up tooling
   * Emacs
-    * Use every day for journaling
+    x Use every day for journaling
     * Complete 3 Emacs Rocks! modules
     * Enable .md syntax highlighting
+    * use prelude theme?
     * Talk to Greg about racket mode
   * Debugger
     * Use it at least once in LOI
   * CL
+    * See Geoff's slides and that person's book
     * on hold for moment (but I know the good books!)
 
 <a name = "goals_archive">
@@ -154,6 +160,9 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 * Tutorials
   * [Learn Code the Hard Way: Command Line Crash Course](http://cli.learncodethehardway.org/book/)
   * [The Linux Command Line](http://linuxcommand.org/tlcl.php)
+* Slides
+  * [Geoff's Presentation]()
+* 
 
 #### Distributed Systems
 * Articles
