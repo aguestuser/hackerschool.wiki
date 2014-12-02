@@ -22,28 +22,37 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 * Have a more directed check-in (see [below](#check_in_questions))
 
-* Get better at FP
-  * PLAI: Ch 4-6 (realistic?)
-  * FP in JS: Ch 2.2 - 4 (realistic?)
+  * Project work
+    * LOI
+      * add tests for id match
+      * look at joins library
+      * add function to import DOB data
+        * joins
+        * insert-if
+      * start doing express.js tutorials
+    * FireWhisper
+      * Watch Scala coursera intro
+      * Ask facilitator about sources for thinking about app
 
-* Incorporate lessons into LOI
-  x Add testing db
-  x Finish tests for linked doc write
-  * Import 
+  * Book work
+    * FP in JS Ch 2 & 3
+    * PLAI Ch 4?
+      * Ask MM for help focusing?
 
-* Express.js
-  * Do 2 tutorials(which?)
-  * Start reading (follow next() as first line of inquiry)
-  * Set time to folo w/ Margo next week & plan for inviting others
+  * Languages
+    * read express.js (next() as way in)
+    * folo w/ Margo
 
-* Level up tooling
-  * Emacs
-    x Use every day for journaling
-    * Complete 3 Emacs Rocks! modules
-    * Enable .md syntax highlighting
-    * use prelude theme?
-    * Talk to Greg about racket mode
-  * Debugger
+  * Tooling
+    * install racket-mode in emacs
+    * start using for little schemer
+    * questions:
+      * why aren't new files showing up in diredit?
+      * why is 2-space tabbing breaking after linebreak?
+      * git from inside emacs: worth learning?
+
+
+* Debugger
     * Use it at least once in LOI
   * CL
     * See Geoff's slides and that person's book
@@ -60,23 +69,13 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 * For check-in
 
-  * Look at FP learning applied to LOI -- how'd I do?
-    * How to go about making parser a module instead of an object?
-      * Main question: what do I do with all the private methods?
-    * Substitute for private attributes/constants?
-      * Trying to be less OOP, I avoided creating *any* attributes on the parser object, when  it would have been convenient to have a couple for bits of state (paths, translations) that are provided by the user but bever change. Instead of storing these as attributes in the object, I passed them as arguments from a scope (the main loop or the testing suite) just outside the object. This was great because it allowd me to avoid creating state and maintain referential transparency, but it was annoying because I wound up having to pass around the same variable argument all the time. If I was doing OOP, I'd just make this a private attribute inside the class instance (eg: my.translations). But I'm not! Are there any other functional alternatives to get the same (DRY-er) result? Something involing currying or closure?
-    * Rename parse.js (since it includes parser.js and db_accessor.js) -- what is this higher scope that accesses both objects? "import.js"?
-    * interpreter pattern
-      * i'm told i'm using an "interpreter pattern." what does that mean?
-      * also told i'm running the risk of creating an overly abstruse DSL through this pattern. are there ways i could make this code more readable?
-    * Creating too many variables in main loop?
-    * How to test the ID bit (when it creates a unique ID!)
-    * Is it okay that I'm using tests & console.logs to debug instead of a formal debugger?
-      * If I wanted to use a debugger, what would that look like? 
-  * PLAI
-    * What's going on with this 's-expr thing?
-    * Can I come up with more questions????
-    
+* Accumulated from notes:
+
+  * is it worth figuring out git from Emacs?
+  * should I jump into the data science or algo study groups?
+    * should I help create one later on?
+  * what is associative data modeling?
+
 * JS
 
 * _What's the project for the express.js close reading?_
@@ -152,9 +151,11 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
   * [Functional Programming in Scala](http://it-ebooks.info/book/3099/)
   * [Functional Programming Principles in Scala (Coursera)](https://www.coursera.org/course/progfun)
   * [Programming in Scala 2nd edition](http://www.chegg.com/textbooks/programming-in-scala-2nd-edition-9780981531649-0981531644?trackid=SZgDVYy1&strackid=A7rm7abq&ii=1&om_ss=1)
+  * [ ]
 
 #### Language Design
   * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)
+  * [Modern Compiler Implementation in ML](http://www.amazon.com/Modern-Compiler-Implementation-Andrew-Appel/dp/0521607647)
 
 #### CLI/bash
 * Tutorials
