@@ -18,51 +18,44 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 
 <a name = "goals">
 
-### Goals (Week 2)
-
-* Have a more directed check-in (see [below](#check_in_questions))
-
-  * Project work
-    * LOI
-      * add tests for id match
-      * look at joins library
-      * add function to import DOB data
-        * joins
-        * insert-if
-      * start doing express.js tutorials
-    * FireWhisper
-      * Watch Scala coursera intro
-      * Ask facilitator about sources for thinking about app
-
-  * Book work
-    * FP in JS Ch 2 & 3
-    * PLAI Ch 4?
-      * Ask MM for help focusing?
-
-  * Languages
-    * read express.js (next() as way in)
-    * folo w/ Margo
-
-  * Tooling
-    * install racket-mode in emacs
-    * start using for little schemer
-    * questions:
-      * why aren't new files showing up in diredit?
-      * why is 2-space tabbing breaking after linebreak?
-      * git from inside emacs: worth learning?
+### Goals (Week 3)
 
 
-* Debugger
-    * Use it at least once in LOI
-  * CL
-    * See Geoff's slides and that person's book
-    * on hold for moment (but I know the good books!)
+  * firech(a)t
+    * get through a few (how many?) coursera lectures
+    * learn a little bit (how much? from where?) about networks, sockets
+    * make list (with help from alan) of smaller units of learning about networks, concurrency
 
-<a name = "goals_archive">
+  * lots_o_info
+    * add translation for joins
+    * study joins library
+    * import PLUTO, DOB data
+    * be ready to run queries w/ crew at sunday hack night
+
+  * cs
+    * dip toe into stanford algorithms course
+    * learn what "interpeter pattern" is
+    * talk w/ matt about:
+      * FP/OOP trade-offs papter
+      * scala work
+      * "interpreter pattern" for csv parsing, other options
+
+  * calisthenics
+    * ch. 5 - 7 in Little Schemer
+    * debugger module in 
+
+  * emacs
+    * use emacs for little schemer
+    * use emacs for nodeschool modules
+    * figure out git
+    * install md mode 
+    * find out if there are node modes
+    
 
 ### Goals Archive
   * [[Week 1|goals_week_01]]
-
+  * [[Week 2|goals_week_02]]
+  
 <a name = "questions">
 
 ### Questions

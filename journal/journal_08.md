@@ -29,10 +29,29 @@
 
   * Languages
     * JS
-      * 
-      * read express.js (next() as way in)
-      * folo w/ Margo
- 
+      * read about koa.js, explore yield
+      * read express.js (next() as way in), folo w/ Margo
+      * debugging in node
+        * see browser bookmarks
+        * [docs](http://nodejs.org/api/debugger.html)
+        * [mocha guide](https://www.jetbrains.com/webstorm/webhelp/run-debug-configuration-mocha.html)
+        * [another mocha guide](http://dailyjs.com/2013/08/22/mocha-debugger/)
+        * [node debug school](https://github.com/joyent/node-debug-school)
+      * nodeschools
+        * bug clinic
+        * async you
+        * promise it won't hurt
+        * stream-adventure
+        * anything about yield?
+      * mongo
+        * read about fastjoin library
+
+  * Papers
+    * On concurrency/yield:
+      * [Why coroutines won’t work on the web](http://calculist.org/blog/2011/12/14/why-coroutines-wont-work-on-the-web/)
+      * [Yield: Mainstream Delimited Continuations](http://www.cs.indiana.edu/~sabry/papers/yield.pdf)
+    * On functional data structures
+      * [On Understanding Data Abstraction, Revisited](http://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf) --> about trade-offs btw/ p.matrix() v. parser.matrix(p)
 
   * Tooling
     * install racket-mode in emacs
