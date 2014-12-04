@@ -105,6 +105,21 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 <a name = "bullpen">
 ### Bullpen
 
+_______________
+
+#### CS
+_______________
+
+#### Papers
+
+* On concurrency in JS:
+  * [Why coroutines won’t work on the web](http://calculist.org/blog/2011/12/14/why-coroutines-wont-work-on-the-web/)
+  * [Yield: Mainstream Delimited Continuations](http://www.cs.indiana.edu/~sabry/papers/yield.pdf)
+* On functional data structures
+  * [On Understanding Data Abstraction, Revisited](http://www.cs.utexas.edu/~wcook/Drafts/2009/essay.pdf) --> about trade-offs btw/ p.matrix() v. parser.matrix(p)
+* Distributed Systems
+  * [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
+
 #### Functional Programming
 
 * Books
@@ -131,13 +146,25 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
     * [source (ocaml)](https://github.com/facebook/flow)
   * 
 
+______________
+
+#### Languages
+______________
+
 #### JS
-* Libraries/Frameworks
+##### Libraries/Frameworks
   * [jsx](http://facebook.github.io/react/docs/jsx-in-depth.html)
   * [react.js](http://facebook.github.io/react/)
   * [angular.js](https://angularjs.org/)
 * Tools
   * [benchmarking](http://www.jsperf.com)
+
+##### Debugging in Node
+   * [docs](http://nodejs.org/api/debugger.html)
+   * [mocha guide](https://www.jetbrains.com/webstorm/webhelp/run-debug-configuration-mocha.html)
+   * [another mocha guide](http://dailyjs.com/2013/08/22/mocha-debugger/)
+   * [node debug school](https://github.com/joyent/node-debug-school)
+
 
 #### Scala
   * [Scala Puzzlers](http://www.artima.com/shop/scala_puzzlers)
@@ -150,17 +177,18 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
   * [Programming Languages: Application and Interpretation](http://cs.brown.edu/courses/cs173/2012/book/)
   * [Modern Compiler Implementation in ML](http://www.amazon.com/Modern-Compiler-Implementation-Andrew-Appel/dp/0521607647)
 
+________________
+
+#### Tooling
+________________
+
 #### CLI/bash
 * Tutorials
   * [Learn Code the Hard Way: Command Line Crash Course](http://cli.learncodethehardway.org/book/)
   * [The Linux Command Line](http://linuxcommand.org/tlcl.php)
 * Slides
   * [Geoff's Presentation]()
-* 
 
-#### Distributed Systems
-* Articles
-  * [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
 
 #### Git
 * Tutorials
@@ -170,6 +198,7 @@ It's a curriculum-less, facilitator-ful "un-school" full of friendly smart peopl
 * [An Axiomatic Basis for Computer Programming](http://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf)
 * [Understanding and Expressing Scalable Concurrency](http://www.mpi-sws.org/~turon/turon-thesis.pdf)
   * See esp. Ch 2 on "Concurrency meets Parallelism"
+
 
 ### Docs
 #### Racket
