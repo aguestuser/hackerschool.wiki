@@ -148,6 +148,18 @@ _______________
 
 ______________
 
+#### OSS
+______________
+
+* Resources on diving in
+  * [From sit still to scratch your own itch](http://geekfeminism.org/2013/04/28/from-sit-still-to-scratch-your-own-itch/)
+  * [Introducing yourself to unfamiliar open source projects](http://blog.melchua.com/2013/06/19/hacker-school-introducing-yourself-to-unfamiliar-open-source-projects/)
+  * [Advice on moving up to larger open source projects](http://skud.dreamwidth.org/81637.html)
+  * [Learning Styles](http://www4.ncsu.edu/unity/lockers/users/f/felder/public/Learning_Styles.html)
+] 
+
+______________
+
 #### Languages
 ______________
 

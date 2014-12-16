@@ -18,3 +18,13 @@
 * [scala problem set?]
 /
 * chapter in little schemer
+
+### express reading notes
+
+
+### emacs questions
+* why isn't autocomplete working?
+* what's the equivalent for hitting 'up' to retrieve last command issued?
+* can i make it not spit out all that weird stuff when i install a node module?
+
+
