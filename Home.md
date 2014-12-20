@@ -158,6 +158,8 @@ ______________
   * [Learning Styles](http://www4.ncsu.edu/unity/lockers/users/f/felder/public/Learning_Styles.html)
 ] 
 
+* Read express.js
+  * [how it works!](https://gist.github.com/hueniverse/a3109f716bf25718ba0e)
 ______________
 
 #### Languages

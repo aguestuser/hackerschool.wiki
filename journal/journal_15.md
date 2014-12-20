@@ -3,7 +3,7 @@
 
 ### Today's Goals
 
-* >= 3 chapters in Scala for impatient
+x >= 3 chapters in Scala for impatient
 * install android emulator
 * read cakesolutions blog
 * look at 1 scaloid example file
