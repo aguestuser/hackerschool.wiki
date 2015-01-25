@@ -67,4 +67,10 @@
     };
     ```
     * don't need to know how many times you want to call ahead of time!
-    
+
+* danger of mutation v. referential transparency
+  * example of `uniqueString()` or any incrementing fn that closes over a private counter var
+  * though possible to capture free variable in closure scope to make it private, you're still exposed to perils of mutation
+  * you lose _referential transparency_ ie: the ability to replace any instance of a function w/ its value
+    * why? b/c if a function mutates a private var, it's impossible to know what its value is ahead of time w/o knowing *exactly* how many times its been called
+    * begs question: what's the alternative pattern?

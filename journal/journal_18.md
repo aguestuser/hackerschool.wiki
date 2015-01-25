@@ -7,6 +7,13 @@
 
 ### Goals
 
+* get familiar w/ magit
+* home base is magit-status
+  * key bind it to something
+*
+
+//
+
 * pair w/ margo on koa
 * (read koa stuff)
 //android
