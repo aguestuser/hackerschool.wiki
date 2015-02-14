@@ -3,22 +3,22 @@
 
 ## intentions for the week
 
-* keep an eye on jobs
-* drive to value in BT project (non-blocking io)
-* learn difference between futures & async
-* check in w/ JS
-* open the door with monads
+x keep an eye on jobs
+x drive to value in BT project (non-blocking io)
+/ learn difference between futures & async
+/ check in w/ JS
+/ open the door with monads
 
 ## goals for week
 
 * s_c
-  * working tracker request
+  x working tracker request
   * semi-working PeerTalkr
   * implement parralel processes for TrakrTalkr
 
 * understand async
-  * read dispatch docs (THIS IS SO GOOD!)
-  * read [chapter 10 in ScByEx on for comprehensions](http://www.scala-lang.org/docu/
+  x read dispatch docs (THIS IS SO GOOD!)
+  x read [chapter 10 in ScByEx on for comprehensions](http://www.scala-lang.org/docu/
   files/ScalaByExample.pdf)
 
 * jobs
