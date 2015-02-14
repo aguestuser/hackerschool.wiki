@@ -10,18 +10,18 @@
 ## Outline
 
 1. Monads are magic!
-   * exhibit A: 35 lines to 10 w/
+   * exhibit A: [35 lines](https://github.com/aguestuser/supreme_clientelle/blob/fc866186c7a510a778a1eb625364d6e2c6d53614/src/main/scala/supreme_clientelle/bencode/BCodr.scala#L17-L52) to [10 lines](https://github.com/aguestuser/supreme_clientelle/blob/fe8268460874ded4e6f507bbdaaea75c43cd4375/src/main/scala/supreme_clientelle/bencode/BCodr.scala#L27-L37) w/ parser combinators!
 2. Monads are algebra!
-   * show type signature
-   * talk about apply(unit), flatMap (bind)
+   * show [type signature](http://www.michael-noll.com/blog/2013/12/02/twitter-algebird-monoid-monad-for-large-scala-data-analytics/#monads-in-more-detail)
+   * talk about `apply`(aka `unit`), `flatMap` (aka `bind`)
 3. You can understand it!
    * show "among friends" diagram
    * think of `apply` as putting a thing in a box
    * think of `flatMap` as letting us take it out of the box, do something to it, and put it back in
-   * but this is an oversimplification: go learn the actual albegra to use this!
+   * but this is an oversimplification: go learn the actual albegra!
 4. Demo w/ Future monad
    * emphasize where I use `apply` and `flatMap`
-   * payoff: monads are a tool for abstraction and composition
+   * payoff: monads (like any other good thing in programming) are a useful tool for abstraction and composition
 5. Back to stuff I showed at the beginning
    * (diagram)
    * show chat server code: we're composing `Future` monads
