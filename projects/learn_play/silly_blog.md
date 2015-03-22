@@ -47,7 +47,7 @@
   * to drop into psql:
     `psql -d $DB_NAME -U $USER_NAME`
   * useful psql commands:
-    ```
+    ```sql
     -- make new user (aka role)
     create role new_user with nosuperuser createdb createrole createuser login encrypted password '1234';
     -- list users
